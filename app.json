@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "HealthAI",
+    "slug": "healthai-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": ["**/*"],
+    "android": {
+      "package": "com.emrah.healthai",
+      "permissions": ["INTERNET"]
+    }
+  }
+}
